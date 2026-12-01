@@ -69,7 +69,7 @@ tar -xf "rsync-${VERSION}.tar.gz"
 mv "rsync-${VERSION}" rsync-src
 
 cd rsync-src
-CC="$CC" ./configure --disable-openssl CFLAGS="-static" --host="$TARGET"
+CC="$CC" ./configure --disable-openssl --disable-idn CFLAGS="-static" --host="$TARGET"
 make -j"$(nproc)"
 cd ..
 
