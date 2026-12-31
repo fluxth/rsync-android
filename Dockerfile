@@ -7,7 +7,7 @@ ARG XXHASH_VERSION=0.8.4
 # renovate: datasource=github-releases depName=lz4/lz4 extractVersion=^v(?<version>.*)$
 ARG LZ4_VERSION=1.10.0
 # renovate: datasource=github-releases depName=facebook/zstd extractVersion=^v(?<version>.*)$
-ARG ZSTD_VERSION=1.5.7
+ARG ZSTD_VERSION=1.6.0
 
 WORKDIR /build
 COPY scripts/build-rsync-android.sh .
